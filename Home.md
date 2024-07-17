@@ -1,6 +1,6 @@
-# Arduino Basic Codes Wiki
+# Arduino Codes and Projects Wiki
 
-Welcome to the Arduino Basic Codes Wiki! This is your go-to resource for all the documentation and details about the various projects and components included in this repository.
+Welcome to the Arduino Codes and Projects Wiki! This is your go-to resource for all the documentation and details about the various projects and components included in this repository.
 
 ## Table of Contents
 
