@@ -1,5 +1,3 @@
-# Getting Started
-
 Follow these steps to get started with the Arduino Basic Codes repository.
 
 ## Prerequisites
