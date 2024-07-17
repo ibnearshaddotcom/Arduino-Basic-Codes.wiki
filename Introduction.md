@@ -1,4 +1,4 @@
-Welcome to the Arduino Basic Codes repository! This repository contains a collection of basic Arduino codes for various components and projects. Whether you're a beginner or an experienced Arduino enthusiast, you'll find useful codes and examples to help you get started and expand your projects.
+Welcome to the Arduino Codes and Projects repository! This repository contains a collection of basic Arduino codes for various components and projects. Whether you're a beginner or an experienced Arduino enthusiast, you'll find useful codes and examples to help you get started and expand your projects.
 
 ## Purpose
 The purpose of this repository is to provide a comprehensive set of example codes for common Arduino components and projects, making it easier for users to learn and implement their own projects.
