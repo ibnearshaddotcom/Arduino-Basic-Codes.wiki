@@ -1,0 +1,1 @@
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/ibnearshaddotcom/Arduino-Basic-Codes/blob/main/LICENSE) file for more details.
