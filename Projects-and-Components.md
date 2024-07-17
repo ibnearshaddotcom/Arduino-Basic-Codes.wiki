@@ -1,5 +1,3 @@
-# Projects and Components
-
 This section provides detailed documentation for each project and component included in this repository.
 
 ## Bluetooth Control
