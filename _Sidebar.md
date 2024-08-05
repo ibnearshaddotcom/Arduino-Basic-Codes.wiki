@@ -1,7 +1,0 @@
-- [Home](https://github.com/ibnearshaddotcom/Arduino-Basic-Codes/wiki/Home)
-- [Introduction](https://github.com/ibnearshaddotcom/Arduino-Basic-Codes/wiki/Introduction)
-- [Getting Started](https://github.com/ibnearshaddotcom/Arduino-Basic-Codes/wiki/Getting-Started)
-- [Projects and Components](https://github.com/ibnearshaddotcom/Arduino-Basic-Codes/wiki/projects-and-components)
-- [Contributing](https://github.com/ibnearshaddotcom/Arduino-Basic-Codes/wiki/contributing)
-- [License](https://github.com/ibnearshaddotcom/Arduino-Basic-Codes/wiki/license)
-- [Contact](https://github.com/ibnearshaddotcom/Arduino-Basic-Codes/wiki/Contact)
